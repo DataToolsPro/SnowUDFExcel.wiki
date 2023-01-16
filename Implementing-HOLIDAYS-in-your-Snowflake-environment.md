@@ -1,6 +1,7 @@
 The UDF functions in this repository for WEEKDAY, NETWORKDAYS, and WORKDAY were implemented to use a Snowflake table to acquire the Holidays that are skipped. This article describes how to install the HOLDIAYS Table:
 
-`BEGIN;
+<code>
+BEGIN;
 -- Create the HOLIDAYS table in Snowflake
 CREATE TABLE HOLIDAYS (
     HOLIDAY DATE,
@@ -57,6 +58,8 @@ VALUES
 ('2026-12-25','Christmas Day');
 
 COMMIT;
+
+</code>
 
 `
 
